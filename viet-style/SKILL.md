@@ -40,6 +40,7 @@ Khi quy tắc ở đây xung đột với yêu cầu rõ ràng của người d�
 | V02 | Dấu trích dẫn và đánh dấu từ ngữ | Nháy kép cong `“…”` (U+201C mở, U+201D đóng) | Nháy kép thẳng `"…"` (U+0022), nháy đơn `'…'`                                                               | Chuẩn trong hồ sơ, văn bản, báo cáo tiếng Việt.                                                                                                                                             |
 | V03 | Liên từ "và"                     | Chữ "và"                                     | Ký hiệu `&`                                                                                                 | Dùng chữ "và" trong phần tiếng Việt: "Nguyễn Văn A và Trần Thị B", "Sở Kế hoạch và Đầu tư". Tên riêng tiếng Anh có sẵn `&` (ví dụ tên công ty nước ngoài) thuộc phần tiếng Anh, giữ nguyên. |
 | V04 | Dấu phẩy trước "và"              | Không có dấu phẩy: "A, B và C"               | "A, B, và C"; "…, và …"                                                                                     | Áp dụng cho cả liệt kê lẫn nối hai mệnh đề.                                                                                                                                                 |
+| V05 | Trích lồng trong trích dẫn | Nháy đơn cong `‘…’` (U+2018 mở, U+2019 đóng), chỉ khi trích lồng bên trong một trích dẫn đã dùng nháy kép | Nháy đơn thẳng `'…'` (U+0027); nháy đơn cong ở chỗ không phải trích lồng | |
 
 ### Ghi chú cách viết thay thế gạch dài (V01)
 
@@ -79,7 +80,6 @@ Skill chỉ có văn bản, nên rà bằng cách tự đọc lại bản nháp,
 
 - Trong văn bản học thuật, APA 7 thắng quy tắc "và" và dấu phẩy trước "và" trong mục Quy định chung: trích dẫn trong ngoặc và danh mục tài liệu tham khảo dùng `&` khi APA yêu cầu; câu văn xuôi tiếng Việt vẫn dùng chữ "và". Nếu người dùng muốn dùng "và" cả trong trích dẫn, ghi lại tại đây.
 - Cách áp APA 7 cho tài liệu và tác giả tiếng Việt (thứ tự tên, dịch tiêu đề, viết "và" thay vì "&"). Khi gặp, theo hướng dẫn chính thức của APA, hoặc quy định riêng của trường, tạp chí nơi nộp bài nếu có.
-- Nháy đơn cong `‘…’` chỉ dùng khi trích lồng bên trong một trích dẫn đã dùng nháy kép (mục Quy định chung).
 - Apostrophe trong từ tiếng Anh nằm giữa văn bản tiếng Việt (client's, don't) giữ nguyên.
 
 ## Cách cập nhật skill này

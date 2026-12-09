@@ -1,6 +1,25 @@
 # Nghị định 30/2020/NĐ-CP: thể thức văn bản hành chính và hồ sơ dự án
 
-Đọc file này khi soạn công văn, tờ trình, quyết định, biên bản, hồ sơ dự án, thuyết minh hoặc văn bản hành chính khác. Quy tắc ký tự chung (V01 đến V04) nằm trong `SKILL.md`.
+Đọc file này khi soạn công văn, tờ trình, quyết định, biên bản, hồ sơ dự án, thuyết minh hoặc văn bản hành chính khác. Quy tắc ký tự chung (V01 đến V05) nằm trong `SKILL.md`.
+
+## Mục lục
+
+- Tra nhanh cho các loại người dùng hay soạn
+- H01. Quy định chung (Phụ lục I, Phần I, Mục I)
+- H02. Thành phần thể thức chính và cách trình bày
+- H03. Số, ký hiệu văn bản (ô 3)
+- H04. Địa danh và thời gian ban hành (ô 4)
+- H05. Nội dung văn bản (ô 6)
+- H06. Chức vụ, họ tên, chữ ký (ô 7)
+- H07. Nơi nhận (ô 9a, 9b)
+- H08. Phụ lục văn bản (và mẫu 2.1, 2.2)
+- H09. Chữ viết tắt tên loại (Phụ lục III, Mục I)
+- H10. Mẫu trình bày theo loại (Phụ lục III, Mục II)
+- H11. Bản sao văn bản (Phụ lục I, Phần II)
+- H12. Viết hoa trong văn bản hành chính (Phụ lục II)
+- H13. Dấu câu không do nghị định quy định
+- Cách giao văn bản hành chính
+- Lưu ý riêng của mục này
 
 Thể thức và kỹ thuật trình bày theo **Nghị định 30/2020/NĐ-CP**: Điều 7 đến 9, Phụ lục I (thể thức, kỹ thuật trình bày), Phụ lục II (viết hoa), Phụ lục III (chữ viết tắt tên loại, mẫu trình bày). Chuẩn của Nhà nước thắng mục Quy định chung khi mâu thuẫn. Toàn bộ hồ sơ dự án theo chuẩn này. Nội dung dưới đây đối chiếu với bản scan văn bản gốc (đọc qua OCR). Số "ô N" là ô vị trí trong sơ đồ Mục IV Phần I Phụ lục I.
 
